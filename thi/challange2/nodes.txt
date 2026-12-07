@@ -1,0 +1,9 @@
+=== NODES ===
+0 MatMul 
+1 Add 
+2 Relu 
+3 MatMul 
+4 Add 
+5 Relu 
+6 MatMul 
+7 Add 

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.o
+.env
+New DOC Document.doc
+ctf5-12/snackbot/snackbot/
+test/opensource-challenge-player/opensource-challenge/
+thi/smartgpt_extracted/
+thi119/RE/Baocao_TTCSN_T4.docx
+.idea/
+*.gpr
+*.rep/
+*.lock
+*.lock~
